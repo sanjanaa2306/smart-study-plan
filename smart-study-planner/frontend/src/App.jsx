@@ -1,0 +1,1 @@
+// App.jsx content placeholder (user code should be placed here)
